@@ -1,0 +1,12 @@
+labels in json: 1000 | images on disk: 500
+json keys without image: 500 | images without label: 0
+raw shape strings: {'Cross': 177, 'Square': 328, 'None': 4, 'L-Shape': 491}
+kept 252/1000 labelled images; dropped: {'missing_file': 500, 'bad_shape': 248}
+clean class counts: {'Cross': 89, 'Square': 163}
+image sizes: {(4096, 3068): 81, (4096, 2730): 171}
+project/survey groups: 11 | images per group min/median/max: 1/14/76
+distinct gcp_ids: 83 | images per gcp median/max: 3/7
+gcp_ids with INCONSISTENT shape labels: 0 []
+mark position (normalised) x mean/std 0.47/0.24, y mean/std 0.52/0.26
+marks within 3% of the image border: 0
+test images: 300 | test sizes: {(4096, 2730): 135, (4096, 3068): 63, (4000, 3000): 2}
